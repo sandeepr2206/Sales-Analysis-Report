@@ -137,3 +137,33 @@ Power BI | DAX | Power Query | Data Cleaning | Data Modeling | Business Intellig
 This project demonstrates practical business intelligence skills by converting sales data into interactive dashboards and meaningful performance analysis.
 
 It showcases the use of Power BI, DAX, Power Query, data modeling and visualization techniques for business reporting and decision-making.
+
+## Dashboard Preview
+
+### Page 1 - Home Page
+<img width="1321" height="741" alt="Home Page" src="https://github.com/user-attachments/assets/437b1e51-c37e-4529-9c1a-2fae4a6df8c1" />
+
+### Page 2 - Sales Profit Analysis
+<img width="1325" height="731" alt="Sales   Profit Analysis" src="https://github.com/user-attachments/assets/d0b9b596-cc31-4dde-9734-295b8fd043bd" />
+
+### Page 3 - Average Sales Analysis
+<img width="1320" height="742" alt="Average Sales Analysis" src="https://github.com/user-attachments/assets/dd2ffc0f-5f51-43b4-b930-2bdffa9a4764" />
+
+### Page 4 - Sales Performance Analysis
+<img width="1322" height="742" alt="Sales Performance Analysis" src="https://github.com/user-attachments/assets/2728f18b-804e-48dc-8816-267943671521" />
+
+### Page 5 - Top N Products Analysis
+<img width="1316" height="746" alt="Top N Product Analysis" src="https://github.com/user-attachments/assets/03538e82-6400-4a75-a3b7-20969dc92352" />
+
+### Page 6 - Sales Vs Target Analysis
+<img width="1326" height="742" alt="Sales vs Target Analysis" src="https://github.com/user-attachments/assets/a2b657cc-3a4c-4cb4-a7b7-ac0283c08603" />
+
+### Page 7 - Consumer Segment Analysis
+<img width="1317" height="742" alt="Consumer Segmant Analysis" src="https://github.com/user-attachments/assets/7ef8af0f-1685-4cf6-8a2d-43cba6638511" />
+
+### Page 8 - Corporate Segment Analysis
+<img width="1330" height="742" alt="Corporate Segmant Analysis" src="https://github.com/user-attachments/assets/60c5eef4-51a4-44bc-aadf-24c0dbbe8cce" />
+
+### Page 9 - Home Office Segment Analysis
+<img width="1287" height="721" alt="Home office Segmanent Analysis" src="https://github.com/user-attachments/assets/c293d723-e8f8-43ed-9c73-874d1013279a" />
+
